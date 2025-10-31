@@ -1,0 +1,85 @@
+:root {
+  color-scheme: dark;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  background: radial-gradient(circle at top, #29263c, #0f0c1a 65%);
+  color: #f5f5f5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page {
+  width: 100%;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scene {
+  max-width: 28rem;
+  width: 100%;
+  background: rgba(18, 18, 28, 0.9);
+  border-radius: 1.5rem;
+  padding: 2.75rem 2.5rem;
+  box-shadow: 0 24px 72px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(16px);
+  text-align: center;
+}
+
+.scene__card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.scene__heading {
+  font-size: 2.75rem;
+  margin: 0;
+  color: #ffce63;
+  letter-spacing: 0.05em;
+}
+
+.scene__subheading {
+  font-size: 1.15rem;
+  margin: 0;
+  color: rgba(245, 245, 245, 0.7);
+}
+
+.scene__body {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin: 0;
+  color: rgba(245, 245, 245, 0.75);
+}
+
+.scene__footer {
+  display: flex;
+  justify-content: center;
+}
+
+.scene__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
